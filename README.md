@@ -1,3 +1,5 @@
+> **Moved:** this course now lives in [uw-platteville-ee-coursework](https://github.com/Hazem-AF-Younis/uw-platteville-ee-coursework/tree/main/digital/ee3770-digital-logic), with my other UW–Platteville coursework. This repository is archived.
+
 # Digital logic labs (EE 3770, UW–Platteville, Fall 2016)
 
 My lab reports and final project from EE 3770 Digital Logic and Design at the University of Wisconsin–Platteville. The labs move from gates on a breadboard to medium-scale integration (MSI) chips and then to Quartus II on an Altera board.
